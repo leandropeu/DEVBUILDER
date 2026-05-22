@@ -1,0 +1,101 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  --bg: #0a0a0b;
+  --panel: #121319;
+  --panel-2: #161821;
+  --border: #2a2e3a;
+  --text: #e7e9ee;
+  --muted: #9aa1af;
+  --accent: #3b82f6;
+  --accent-soft: #1f3258;
+}
+
+body {
+  margin: 0;
+  background: radial-gradient(1200px 600px at 15% -10%, #1a1f2d 0%, var(--bg) 45%), var(--bg);
+  color: var(--text);
+  font-family: "Inter", "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+.ds-shell {
+  min-height: 100vh;
+  padding: 24px;
+}
+
+.ds-wrap {
+  margin: 0 auto;
+  max-width: 1200px;
+}
+
+.ds-card {
+  background: linear-gradient(180deg, var(--panel-2), var(--panel));
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.ds-input,
+.ds-select,
+.ds-textarea {
+  width: 100%;
+  border: 1px solid var(--border);
+  background: #090b11;
+  color: var(--text);
+  border-radius: 10px;
+  outline: none;
+}
+
+.ds-input:focus,
+.ds-select:focus,
+.ds-textarea:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 25%, transparent);
+}
+
+.ds-btn {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: #1a1d27;
+  color: var(--text);
+}
+
+.ds-btn-primary {
+  background: #e8e9ec;
+  color: #0d1018;
+  border-color: #e8e9ec;
+}
+
+.ds-segment {
+  display: grid;
+  gap: 8px;
+  border: 1px solid var(--border);
+  background: #0d0f16;
+  border-radius: 12px;
+  padding: 8px;
+}
+
+.ds-segment-btn {
+  border: 1px solid transparent;
+  border-radius: 10px;
+  background: #20232e;
+  color: var(--text);
+}
+
+.ds-segment-btn-active {
+  background: #e8e9ec;
+  color: #0d1018;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
